@@ -11,6 +11,7 @@
 // v2.6 - Sic    01-04-2020 - Updated Bonus to reflect AutoGrant as of 12/19/2019 gives autogrant up to and including TBM, xpac #22
 
 #include <mq/Plugin.h>
+#include <array>
 
 PreSetup("MQ2AASpend");
 PLUGIN_VERSION(2.6);
